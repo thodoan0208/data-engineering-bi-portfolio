@@ -117,39 +117,7 @@ flowchart LR
     E --> I
     F --> I
 
-Data modeling and quality standards
-- Document the grain, primary keys, foreign keys and business meaning of each table.
-- Aggregate independent facts before joining to avoid duplicating spend, orders or revenue.
-- Reconcile source, staging and analytical totals using repeatable SQL checks.
-- Distinguish additive transaction measures from semi-additive inventory and subscription snapshots.
-- Define KPI denominators and filter contexts explicitly; use ratios of sums when appropriate.
-- Provide versioned source code, reproducible data generation, test logs and transparent limitations.
-The retail, campaign, product and MMM projects document local SQLite execution and automated tests in their own repositories. Power BI DAX and dashboard layouts are implementation specifications; Python previews are not native Power BI screenshots.
-Professional experience
-Analytics Engineer — Sacombank | 2026
-Designed and maintained SQL analytical models and ETL/ELT pipelines for sales performance and incentive calculations, using Apache NiFi, Amazon Redshift and Amazon S3. Partnered with Business and Finance on integrated dataset validation.
-
-Product Data Analyst — THACO Group | Feb 2025 – Jan 2026
-Developed commercial and channel KPIs, financial data models and dashboards. Automated revenue validation and reconciliation; contributed to data platform migration and UAT.
-
-Data Analyst — FPT Software | Feb 2024 – Dec 2024
-Supported exploratory and variance analysis, business requirements, SQL automation and Power BI workflows.
-
-Data Analyst — Wrapex Ltd (Prowrap), UK | Oct 2021 – Nov 2023
-Reconciled supplier and cost data and provided operational reports.
-
-Technical skills
-Domain	Skills
-Database and SQL	Advanced SQL, CTEs, window functions, dimensional modeling, query optimization
-ETL/ELT and warehouse	Apache NiFi, Amazon Redshift, Amazon S3, data integration
-Data quality	Reconciliation, integrity checks, validation, documentation and UAT
-BI	Power BI, DAX, Excel, Looker, business KPI design
-Analytics automation	Python, pandas, SQL-based reporting and reusable workflows
-Collaboration	Requirements analysis, stakeholder communication, Jira, Confluence
-Professional direction
-Analytics Engineer · Senior BI Analyst · Data Warehouse Analyst · Data Analytics Specialist
-
-I am developing further expertise in modern data transformation practices, orchestration and production data observability. The current portfolio does not claim a deployed dbt, Fabric or cloud-native production platform.
+.
 
 
 
