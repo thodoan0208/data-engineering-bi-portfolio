@@ -46,6 +46,10 @@ and actionable business insights.
 
 ---
 
+## Professional case studies — experience-to-evidence
+
+[Explore five professional case studies and the reproducible Python/SQLite demo](professional-case-studies/README.md): banking sales & incentive analytics, commercial BI and finance reconciliation, HR migration quality, automated SQL reporting, and supplier operations. Seven local tests passed on 22 December 2026. **Independent synthetic reconstructions only; no employer data, code, rules, or business impact.**
+
 ## Featured Projects
 
 ### 1. E-commerce & Retail Marketing Analytics
@@ -117,10 +121,4 @@ flowchart LR
     E --> I
     F --> I
 
-.
-
-
-
-
-
-
+```
