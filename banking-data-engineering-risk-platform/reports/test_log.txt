@@ -1,0 +1,13 @@
+test_bad_account (test_pipeline.PipelineTest.test_bad_account) ... ok
+test_bad_amount_and_date (test_pipeline.PipelineTest.test_bad_amount_and_date) ... ok
+test_batch_replay_rejected (test_pipeline.PipelineTest.test_batch_replay_rejected) ... ok
+test_conflict (test_pipeline.PipelineTest.test_conflict) ... ok
+test_dedup (test_pipeline.PipelineTest.test_dedup) ... ok
+test_full (test_pipeline.PipelineTest.test_full) ... ok
+test_portfolio_ratio (test_pipeline.PipelineTest.test_portfolio_ratio) ... ok
+test_valid (test_pipeline.PipelineTest.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.327s
+
+OK

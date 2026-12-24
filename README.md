@@ -122,3 +122,7 @@ flowchart LR
     F --> I
 
 ```
+
+## Banking portfolio lab
+
+- [Banking Data Engineering & Risk Analytics Platform](banking-data-engineering-risk-platform/README.md) — reproducible Python/SQL project using entirely synthetic banking data, with tests and dashboard preview.

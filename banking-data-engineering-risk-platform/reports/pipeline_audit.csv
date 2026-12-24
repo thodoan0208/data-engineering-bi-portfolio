@@ -1,0 +1,3 @@
+batch_id,received,inserted,duplicate,rejected
+batch-001,8000,8000,0,0
+batch-002,4103,4000,100,3

@@ -1,0 +1,7 @@
+{
+  "txn_count": 12000,
+  "loan_snapshot_count": 4200,
+  "quarantine_unique": 3,
+  "cashflow_reconciled": true,
+  "foreign_key_violations": 0
+}
